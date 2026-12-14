@@ -1,7 +1,7 @@
 [project]
 name = "xibalba-auth0"
 version = "0.1.0"
-description = "The one shared Auth0 implementation for Xibalba products: authorization-code + PKCE, multi-audience RS256/JWKS verification, Google/GitHub social connections on the dev-xibalba-solutions tenant."
+description = "The one shared Auth0 implementation for Xibalba products: authorization-code + PKCE, multi-audience RS256/JWKS verification, Google/GitHub social connections on the dev-17fzdbemoh2eupfy tenant."
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
