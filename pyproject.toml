@@ -1,0 +1,24 @@
+[project]
+name = "xibalba-auth0"
+version = "0.1.0"
+description = "The one shared Auth0 implementation for Xibalba products: authorization-code + PKCE, multi-audience RS256/JWKS verification, Google/GitHub social connections on the dev-xibalba-solutions tenant."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Xibalba Solutions LLC" }]
+dependencies = [
+    "PyJWT[crypto]>=2.8.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "cryptography>=42.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["xibalba_auth0*"]
