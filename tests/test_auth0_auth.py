@@ -73,6 +73,14 @@ def test_authorization_url_google_and_github_are_pkce_code_flow():
     assert "connection=github" in github_url
 
 
+def test_logout_url():
+    verifier = Auth0Verifier(TENANT, client_id="test_client_id")
+    url = verifier.get_logout_url("https://app.example/signed-out")
+    assert url.startswith(f"https://{TENANT}/v2/logout?")
+    assert "client_id=test_client_id" in url
+    assert "returnTo=https%3A%2F%2Fapp.example%2Fsigned-out" in url
+
+
 def test_authorization_url_requires_pkce_material():
     verifier = Auth0Verifier(TENANT, client_id="test_client_id")
     with pytest.raises(Auth0Error, match="requires state, nonce and PKCE"):

@@ -102,6 +102,14 @@ class Auth0Verifier:
             params["connection"] = "github"
         return f"https://{self.domain}/authorize?{urllib.parse.urlencode(params)}"
 
+    def get_logout_url(self, return_to: str) -> str:
+        """Auth0 hosted logout URL; ``return_to`` must be in the Auth0
+        application's Allowed Logout URLs (validated by the caller)."""
+        if not self.configured:
+            raise Auth0Error("Auth0 is not configured")
+        params = {"client_id": self.client_id, "returnTo": return_to}
+        return f"https://{self.domain}/v2/logout?{urllib.parse.urlencode(params)}"
+
     def exchange_code(
         self,
         code: str,
