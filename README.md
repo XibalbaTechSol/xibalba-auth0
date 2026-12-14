@@ -21,7 +21,7 @@ the other).
 
 | Var | Meaning | Default |
 |---|---|---|
-| `AUTH0_DOMAIN` | Tenant domain | `dev-xibalba-solutions.us.auth0.com` |
+| `AUTH0_DOMAIN` | Tenant domain | `dev-17fzdbemoh2eupfy.us.auth0.com` |
 | `AUTH0_CLIENT_ID` | Shared Auth0 application client ID | built-in default |
 | `AUTH0_AUDIENCE` | API audience accepted in addition to the above | unset |
 | `AUTH0_CLIENT_SECRET` | Optional confidential-client secret for code exchange | unset |

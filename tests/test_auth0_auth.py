@@ -10,7 +10,7 @@ from cryptography.hazmat.primitives.asymmetric import rsa
 
 from xibalba_auth0 import Auth0Error, Auth0Verifier
 
-TENANT = "dev-xibalba-solutions.us.auth0.com"
+TENANT = "dev-17fzdbemoh2eupfy.us.auth0.com"
 
 
 class _MockJWK:

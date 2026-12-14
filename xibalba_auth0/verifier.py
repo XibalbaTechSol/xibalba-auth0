@@ -6,7 +6,7 @@ integrity-console, and pca-os. Products import ``Auth0Verifier`` from
 in cortex and shield and drifted: cortex gained the code+PKCE flow while
 shield stayed on implicit tokens.)
 
-Tenant: ``dev-xibalba-solutions.us.auth0.com`` (the subscription tenant),
+Tenant: ``dev-17fzdbemoh2eupfy.us.auth0.com`` (the accessible subscription tenant),
 one public web application (``DEFAULT_AUTH0_CLIENT_ID``) shared by every
 UI origin, with ``AUTH0_DOMAIN`` / ``AUTH0_CLIENT_ID`` / ``AUTH0_AUDIENCE``
 env overrides per deployment and social connections for Google
@@ -27,8 +27,8 @@ from jwt.jwks_client import PyJWKClient
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_AUTH0_DOMAIN = "dev-xibalba-solutions.us.auth0.com"
-DEFAULT_AUTH0_CLIENT_ID = "PK3wrtR5kJT9sAXfcQRYaJvsH0KfQw9r"
+DEFAULT_AUTH0_DOMAIN = "dev-17fzdbemoh2eupfy.us.auth0.com"
+DEFAULT_AUTH0_CLIENT_ID = "7uamhKbNtiFU8hJhXjkG21Lmp4g1j9rk"
 SUPPORTED_PROVIDERS = ("google", "github", "auth0")
 
 
